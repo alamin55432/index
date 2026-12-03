@@ -1,0 +1,6 @@
+{
+  "name": "বৈঠকখানা",
+  "description": "বৈঠকখানা - সহজ ও পরিচ্ছন্ন বাংলা সামাজিক মাধ্যম এবং খোলা জানালা",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
